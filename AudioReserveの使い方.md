@@ -1,3 +1,32 @@
+# 使い方
+```C#
+public static void AudioReserve(string speakerName, string contentText, Transform speakerObjTrans, float audioTime = 0.5f)
+```
+
+|引数|内容|
+|-|-|
+|speakerName|誰が音を出すのか、Playerだったりスライムなど|
+|contentText|音の内容、攻撃やジャンプしてる音など|
+|speakerObjTrans|音を出すオブジェクトのTransform|
+|audioTime|音を出す時間|
+
+## 説明
+音が出そうな場面でDebug.Logの気分で書く。
+どんな音を出すのかログが残ります。
+
+## 書き方
+```C#
+void Start()
+{
+    AudioReserveManager.AudioReserve("Player", "攻撃", transform);
+}
+
+void Update()
+{
+    AudioReserveManager.AudioReserve("スライム", "ジャンプしてる音", transform);
+}
+```
+
 # AudioReserveとは
 今までの音声周りの開発フローは
 ```
