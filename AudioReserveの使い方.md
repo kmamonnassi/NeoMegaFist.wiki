@@ -27,6 +27,10 @@ void Update()
 }
 ```
 
+# エラーが起きた場合
+## SceneContextを使っていない
+SceneContext(Zenjectのやつ)がシーン上に1つ以上存在しないとZenjectのエラーが出ます。
+
 # AudioReserveとは
 今までの音声周りの開発フローは
 ```
